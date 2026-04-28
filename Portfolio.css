@@ -1,0 +1,97 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  line-height:1.6;
+}
+
+h1{ 
+  font-size: 60px;
+  color:white;
+  text-align:center;
+  background-color: rgb(255, 0, 251);
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+div.welcome{
+    background-image: url("img2.jpg");
+    height: 650px;
+    width: 1513px;
+}
+nav{
+  background:rgb(154, 52, 202);
+  display:flex;
+  justify-content:center;
+}
+
+nav a{
+  color:white;
+  padding:15px 20px;
+  text-decoration:none;
+}
+
+nav a:hover{
+  background: rgb(177, 84, 193);
+}
+
+h2{
+    background-image: url("img2.jpg");
+    padding: 50px 50px;
+}
+
+
+section{
+  max-width:1000px;
+  margin:auto;
+  padding:40px 20px;
+}
+
+section.about{
+    background-color: aqua;
+    background-image: url(back.png);
+    height: 1000px;
+    width: 2000px;
+}
+.home{
+  text-align:center;
+}
+
+.home h2{
+  font-size:40px;
+  margin-bottom:10px;
+}
+
+.contact input,
+.contact textarea{
+  width:100%;
+  padding:10px;
+  margin:10px 0;
+  border:1px solid #ccc;
+  border-radius:5px;
+}
+
+button{
+  padding:10px 20px;
+  border:none;
+  background: rgb(100, 0, 128);
+  color:white;
+  cursor:pointer;
+}
+
+button:hover{
+  background: rgb(88, 204, 103);
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  
+  color:white;
+  margin-top:40px;
+}
